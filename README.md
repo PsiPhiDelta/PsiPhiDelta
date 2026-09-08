@@ -19,7 +19,7 @@ Check them out at [hoseingholami.com](https://hoseingholami.com)
 ##  Research & Publications
 
 You can find my publications on:
-- [INSPIRE-HEP](https://inspirehep.net/authors/2722814) - My research papers
+- [INSPIRE-HEP](https://inspirehep.net/authors/2817734?ui-citation-summary=true) - My research papers
 
   
 ### Research Code Repositories
